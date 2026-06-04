@@ -1,7 +1,7 @@
 export interface PokemonAPIResponse {
   count:    number;
   next:     string;
-  previous: null;
+  previous: string | null;
   results:  Result[];
 }
 
